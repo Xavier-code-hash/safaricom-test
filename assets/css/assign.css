@@ -9,3 +9,14 @@ body{
     align-items: center;
     justify-content: center;
 }
+
+img{
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+h2:hover{
+    color: rgb(46, 223, 46);
+}
+
